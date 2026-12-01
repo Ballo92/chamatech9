@@ -1,0 +1,16 @@
+# --- Ne jamais mettre sur GitHub ---
+cles_licences*.csv
+licences-*.csv
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+.env
+.env.*
+.dev.vars
+*.pem
+*.key
+# --- Divers ---
+node_modules/
+.DS_Store
+Thumbs.db
+*.zip
